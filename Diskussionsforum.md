@@ -1,1 +1,0 @@
-Her kan vi diskutere diverse
