@@ -91,12 +91,12 @@ Denne struktur bygger på SDU online kursus ”Setting up your course in Blackbo
 
 ## 6. Næste møde 
 Punkter til næste møde: 
-Eksamen
-Evaluering - midtvejsevaluering
-Alignment af vejledere 
-Rubrics
-Tæt på endelige kursusplaner. 
-GitHub - versionsstyring og projektlog
+* Eksamen
+* Evaluering - midtvejsevaluering
+* Alignment af vejledere 
+* Rubrics
+* Tæt på endelige kursusplaner. 
+* GitHub - versionsstyring og projektlog
 
 ## 7. To do 
 
