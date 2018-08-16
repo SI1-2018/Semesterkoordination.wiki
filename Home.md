@@ -1,1 +1,1 @@
-Welcome to the Semesterkoordination wiki!
+Velkommen til Semesterkoordinations-wikien!
