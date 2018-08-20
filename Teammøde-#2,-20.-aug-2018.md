@@ -44,6 +44,8 @@ Vi deler kursusplaner (tæt på endelige) med hinanden. Drøfter udestående om 
 En stor andel af de studerende består ikke programmering efter 2. semester. Det kan bl.a. skyldes at de studerende ikke efter 1. semester får en god nok pejling på hvor de står. Et vigtigt spørgsmål  er derfor kan vi måler de studerende individuelt og mere pålideligt. Midler er de tællende aktiviteter og den afsluttende projekteksamination. 
 ### fagbeskrivelse med beskrivelse af eksamen [SI1-OOP-U1 Objektorienteret Programmering](http://fagbesk.sam.sdu.dk/?fag_id=41146)
 
+Aslak og Anders formulerer et forslag til en faglig eksamen i programmering adskilt fra projekteksamenen, herunder en reeksaminationsform. 
+
 ## 5. Brug af rubrics 
 ### Oplæg
 Med rubrics menes retteskemaer, typisk digitale. Rubrics kan øge pålidelighed, fairness og transparens.
