@@ -35,6 +35,9 @@ Vi deler kursusplaner (tæt på endelige) med hinanden. Drøfter udestående om 
 * [SI1-COS-U1 Computersystemer](http://fagbesk.sam.sdu.dk/?fag_id=41143)
 * [SI1-ISE-U1 Introduktion til Software Engineering](http://fagbesk.sam.sdu.dk/?fag_id=41144)
 * [SI1-OOP-U1 Objektorienteret Programmering](http://fagbesk.sam.sdu.dk/?fag_id=41146)
+### Semesterplan
+[Overordnet plan for semestret](https://docs.google.com/document/d/1IhzD0d0Zqk5RVLds2eKAijOTlKmS1Aidnx_wJyo8TaQ/edit?usp=sharing)
+
 
 ## 4. Eksamen i SI1-OOP
 ### Oplæg 
