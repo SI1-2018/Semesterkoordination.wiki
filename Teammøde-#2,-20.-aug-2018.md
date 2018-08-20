@@ -43,10 +43,9 @@
 * [SI1-OOP-U1 Objektorienteret Programmering](http://fagbesk.sam.sdu.dk/?fag_id=41146)
 * Tællende aktiviteter med en vægt på 30 %
 * Projekteksamination i semesterprojektet med en vægt på 70 %
-** Den skriftlige dokumentation (projektrapport)
-** Mundtlig præsentation (ved eksamen)
-****** Programmeringen (i forhold til målbeskrivelsen)******
-
+Den skriftlige dokumentation (projektrapport)
+Mundtlig præsentation (ved eksamen)
+**Programmeringen (i forhold til målbeskrivelsen)**
 
 ## 5. Brug af rubrics 
         a.	Eksempler og praksisser
