@@ -45,8 +45,7 @@
 * Projekteksamination i semesterprojektet med en vægt på 70 %
 ** Den skriftlige dokumentation (projektrapport)
 ** Mundtlig præsentation (ved eksamen)
-** Programmeringen (i forhold til målbeskrivelsen)**
-* I bedømmelsen indgår dels en individuel bedømmelse af det skriftlige arbejde, dels en individuel bedømmelse af den mundtlige præstation.
+****** Programmeringen (i forhold til målbeskrivelsen)******
 
 
 ## 5. Brug af rubrics 
