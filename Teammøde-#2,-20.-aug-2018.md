@@ -52,12 +52,12 @@ Lone har benyttet rubrics til både tællende tællende aktiviteter, projektafle
 ### Oplæg
 Status på vejlederansættelser. Teamsamarbejde - alignment. Hvordan klæder vi vejlederne på til at vejlede. 	Hvordan klæder vi vejlederne på til at eksaminere?
 ### Vejledere
-Rasmus Maagaard 
-Erik Sørensen
-Martin Engelbrekt Rossander
-Kasper Fuglsang
-Henrik Lykkegaard Larsen
-Morten Winkler
+* Rasmus Maagaard 
+* Erik Sørensen
+* Martin Engelbrekt Rossander
+* Kasper Fuglsang
+* Henrik Lykkegaard Larsen
+* Morten Winkler
 ## 7. Blackboard
 ## 8. Evaluering – midtvejsevaluering
 ## 9. Næste møde 
