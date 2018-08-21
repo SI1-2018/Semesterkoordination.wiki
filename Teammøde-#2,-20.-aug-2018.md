@@ -60,7 +60,6 @@ Status på vejlederansættelser. Teamsamarbejde - alignment. Hvordan klæder vi 
 * Rasmus Maagaard 
 * Erik Sørensen
 * Martin Engelbrekt Rossander
-* Kasper Fuglsang
 * Henrik Lykkegaard Larsen
 * Morten Winkler
 ## 7. Blackboard
