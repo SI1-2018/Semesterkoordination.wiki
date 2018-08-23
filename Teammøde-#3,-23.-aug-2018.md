@@ -21,7 +21,8 @@ Vi besluttede at gøre det til et krav at bruge Github i projektarbejdet til ver
 * Settings? 
 ## 3. Projektet
 ### Oplæg
-[Overordnet plan for semestret](https://docs.google.com/document/d/1IhzD0d0Zqk5RVLds2eKAijOTlKmS1Aidnx_wJyo8TaQ/edit?usp=sharing)
+* World of Zuul: Hvad er fortællingen? Hvilken type af spil er det? Hvilke udviklinger har vi set på tidligere semestre? Mulige problemformuleringer (spil, teknik)?  
+* [Overordnet plan for semestret](https://docs.google.com/document/d/1IhzD0d0Zqk5RVLds2eKAijOTlKmS1Aidnx_wJyo8TaQ/edit?usp=sharing)
 [Projekthåndbog (semesterhåndbog?)](https://docs.google.com/document/d/1h7-sfBAHMlyaMmYrKlVA77repTzx4qteZ3Nr4nDVTrg/edit?usp=sharing)
 ### Beslutning
 ## 4. Eksamen i SI1-OOP
