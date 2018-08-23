@@ -25,8 +25,9 @@ Vi besluttede at gøre det til et krav at bruge Github i projektarbejdet til ver
 * [Spil generelt](https://da.wikipedia.org/wiki/Computerspil)
 * [Enhancing apprentice-based learning of Java](https://www.researchgate.net/publication/221537861_Enhancing_apprentice-based_learning_of_Java)
 * World of Zuul: Hvad er fortællingen? Hvilken type af spil er det? Hvilke udviklinger har vi set på tidligere semestre? Mulige problemformuleringer (spil, teknik)?  
-* [Overordnet plan for semestret](https://docs.google.com/document/d/1IhzD0d0Zqk5RVLds2eKAijOTlKmS1Aidnx_wJyo8TaQ/edit?usp=sharing)
-[Projekthåndbog (semesterhåndbog?)](https://docs.google.com/document/d/1h7-sfBAHMlyaMmYrKlVA77repTzx4qteZ3Nr4nDVTrg/edit?usp=sharing)
+* [Overblik over semestret](https://docs.google.com/document/d/1IhzD0d0Zqk5RVLds2eKAijOTlKmS1Aidnx_wJyo8TaQ/edit?usp=sharing)
+* [Rammeplan for semestret](https://docs.google.com/document/d/1VecnGvohNFER5srnrGRPCUraQVV3hSvkwxhW6w87wH4/edit?usp=sharing) 
+* [Projekthåndbog (semesterhåndbog?)](https://docs.google.com/document/d/1h7-sfBAHMlyaMmYrKlVA77repTzx4qteZ3Nr4nDVTrg/edit?usp=sharing)
 ### Beslutning
 ## 4. Eksamen i SI1-OOP
 ### Oplæg 
