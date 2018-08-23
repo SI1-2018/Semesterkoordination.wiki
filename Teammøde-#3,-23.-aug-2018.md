@@ -1,12 +1,12 @@
 # Dagsorden 
-## 1. Dagsorden og kommentarer til [referat](https://github.com/SI1-2018/Semesterkoordination/wiki/Teamm%C3%B8de-%232,-20.-aug-2018)
-## 2. Github – versionsstyring og projektlog
-## 3. Projektet
-## 4. Eksamen i SI1-OOP
-## 5. Vejledere
-## 6. Holdinddeling 
-## 7. Blackboard
-## 8. Næste møde
+1. Dagsorden og kommentarer til [referat](https://github.com/SI1-2018/Semesterkoordination/wiki/Teamm%C3%B8de-%232,-20.-aug-2018)
+2. Github – versionsstyring og projektlog
+3. Projektet
+4. Eksamen i SI1-OOP
+5. Vejledere
+6. Holdinddeling 
+7. Blackboard
+8. Næste møde
 
 # Referat
 ## 1. Dagsorden og kommentarer til [referat](https://github.com/SI1-2018/Semesterkoordination/wiki/Teamm%C3%B8de-%232,-20.-aug-2018)
