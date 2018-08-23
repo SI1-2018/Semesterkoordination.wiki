@@ -14,11 +14,11 @@
 ## 2. Github – versionsstyring og projektlog
 ### Oplæg: 
 Vi besluttede at gøre det til et krav at bruge Github i projektarbejdet til versionsstyring og logbog, samt i vejledningen til opfølgning på indsats (insights). Github introduceres i undervisningen og trænes i øvelsestimerne.
-Hvilken rolle skal Frederik have? Blot det gode eksempel eller en aflønnet rolle?
-Skal Github indgå i undervisningen? I øvelsestimerne? Så studerende fx fremlægger via Github?
-Skal der oprettes et team for projektgruppen eller skal github ejes af en enkelt studerende?
-Hvordan sikrer vi privathed: Licens til undervisere og projektvejledere? Studielicens til studerende.  Til beslutning: 
-Settings? 
+* Hvilken rolle skal Frederik have? Blot det gode eksempel eller en aflønnet rolle?
+* Skal Github indgå i undervisningen? I øvelsestimerne? Så studerende fx fremlægger via Github?
+* Skal der oprettes et team for projektgruppen eller skal github ejes af en enkelt studerende?
+* Hvordan sikrer vi privathed: Licens til undervisere og projektvejledere? Studielicens til studerende.  
+* Settings? 
 ## 3. Projektet
 ### Oplæg
 [Overordnet plan for semestret](https://docs.google.com/document/d/1IhzD0d0Zqk5RVLds2eKAijOTlKmS1Aidnx_wJyo8TaQ/edit?usp=sharing)
