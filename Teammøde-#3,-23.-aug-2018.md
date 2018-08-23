@@ -49,7 +49,7 @@ Status på vejlederansættelser
 Retningslinjer. Skabelon fra "Setting up your course on Blackboard" benyttes. Elementer kan evt. udelades, men skal placeres korrekt i forhold til skabelon.  
 ## 8. Næste møde 
 ### Oplæg
-Evaluering i relation til Anders's pædagogikum-projekt og Lones online-kursus projekt
-Vejledermøde den 4. september 12-(16). Foreløbig dagsorden, se: [Overordnet plan for semestret](https://docs.google.com/document/d/1IhzD0d0Zqk5RVLds2eKAijOTlKmS1Aidnx_wJyo8TaQ/edit?usp=sharing)
+* Evaluering i relation til Anders's pædagogikum-projekt og Lones online-kursus projekt
+* Vejledermøde den 4. september 12-(16). Foreløbig dagsorden, se: [Overordnet plan for semestret](https://docs.google.com/document/d/1IhzD0d0Zqk5RVLds2eKAijOTlKmS1Aidnx_wJyo8TaQ/edit?usp=sharing)
 
 
