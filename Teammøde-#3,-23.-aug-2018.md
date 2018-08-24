@@ -62,7 +62,7 @@ Elementer kan evt. udelades, men det der medtages skal placeres korrekt i forhol
 ### Oplæg
 * Evaluering i relation til Anders's pædagogikum-projekt og Lones online-kursus projekt
 * Vejledermøde den 4. september 12-(16). Foreløbig dagsorden, se: [Overordnet plan for semestret](https://docs.google.com/document/d/1IhzD0d0Zqk5RVLds2eKAijOTlKmS1Aidnx_wJyo8TaQ/edit?usp=sharing)
-## 8. todo 
+## Todo 
 * GitHub (se punkt 2): ****Anders**** og ****Aslak**** laver aftale med Frederik og udarbejder vejledning (se punkt 2)
 * Projektinformation (se punkt 3): ****Lone**** melder klar. ****Alle**** reviewer. ****Anders**** sender eksempler på meget forskellige projekter. ****Lone**** laver undervisningseksempler.  (se 
 * Eksamen: ****Lone**** giver besked til Louise om eksamensformen.****Aslak og Anders**** overvejer at bruge klassediagrammer i eksaminationen.
